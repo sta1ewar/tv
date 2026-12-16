@@ -2,7 +2,7 @@
 Create a single playlist for all channels.
 
 ## Address to add into player
-all channels
+all channels  
 https://raw.githubusercontent.com/sta1ewar/tv/main/playlist.m3u  
 only rus, ukr, belarus  
 https://raw.githubusercontent.com/sta1ewar/tv/main/playlist_ru.m3u
