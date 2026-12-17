@@ -44,3 +44,15 @@ http://YOUR_STREAM_URL_HERE/russia24.m3u8
 
 #EXTINF:-1 tvg-id="Match.ru" tvg-name="Матч ТВ" group-title="Спорт",Матч ТВ
 http://YOUR_STREAM_URL_HERE/matchtv.m3u8
+
+#EXTINF:-1 tvg-id="RusskiyDetektiv.ru" tvg-name="Русский Детектив" group-title="Детективы и сериалы",Русский Детектив
+http://YOUR_STREAM_URL_HERE/rusdetektiv.m3u8
+
+#EXTINF:-1 tvg-id="DetectiveJam.ru" tvg-name="DetectiveJam" group-title="Детективы и сериалы",DetectiveJam
+http://YOUR_STREAM_URL_HERE/detectivejam.m3u8
+
+#EXTINF:-1 tvg-id="NST.ru" tvg-name="НСТ" group-title="Детективы и сериалы",НСТ
+http://YOUR_STREAM_URL_HERE/nst.m3u8
+
+#EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-name="Киносерия" group-title="Детективы и сериалы",Киносерия
+http://YOUR_STREAM_URL_HERE/kinoseriya.m3u8
